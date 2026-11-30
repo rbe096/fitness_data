@@ -1,1 +1,5 @@
 ## PSY-3035 Exam
+This is the exam for PSY-3035.
+
+### Data
+The data used in this exam is from my Garmin smart watch. This includes data about several health and fitness metrics including average resting heart rate, Vo2Max, stress-level and types of workouts. The data spans from the early 2023 to mid 2026.
